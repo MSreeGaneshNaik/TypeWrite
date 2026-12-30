@@ -89,7 +89,7 @@ banner() {
   printf '    %s██▄▄ ██▄▄  ▄▄██ ▄▄██%s\n' "${C}" "${N}"
   printf '    %s████▄████▄▄████▄████%s\n' "${C}" "${N}"
   printf '    %s████████████████████%s    %sT Y P E W R I T E%s\n' "${C}" "${N}" "${B}" "${N}"
-  printf '    %s▀████▀████████▀████▀%s    %sby Jericho%s\n' "${C}" "${N}" "${D}" "${N}"
+  printf '    %s▀████▀████████▀████▀%s\n' "${C}" "${N}"
   printf '    %s ▀▀██ ▀▀████▀▀ ██▀▀ %s\n' "${C}" "${N}"
   printf '    %s ▄▄██ ▄▄████▄▄ ██▄▄ %s    A typewriter for your iPhone.\n' "${C}" "${N}"
   printf '    %s▄████▄████████▄████▄%s    %sEvery key clacks. The bell rings%s\n' "${C}" "${N}" "${D}" "${N}"

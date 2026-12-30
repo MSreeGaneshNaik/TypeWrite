@@ -140,7 +140,7 @@ The desk is a neutral near-black. The chrome is a near-neutral light grey that n
 
 - **The page:** Courier Prime (Pica), Special Elite (Elite), Cutive Mono (Office) or Lekton (Gothic). The pitch is the size: Small, Medium and Large fit 36, 30 and 24 columns in the same 306 pt line, so the advance is 8.5, 10.2 or 12.75 pt, and the line height and face scale with it. Lines sit left, centred or right.
 - **The title:** the sheet's face a size up (advance up to 16.3 pt, shrinking to fit), centred across the top, or beside the pressed flower when there is one.
-- **The wordmark:** Special Elite, "TypeWrite" in the sheets panel masthead, beside "by Jericho" in the label style.
+- **The wordmark:** Special Elite, "TypeWrite" in the sheets panel masthead.
 - **Chrome:** the system face, at 15/600 for panel titles, 14 for body and buttons, and 12 for labels and sublines. Labels are sentence case and never tracked capitals.
 - **The count:** monospace with tabular figures and a typewriter-era thousands mark: `175 / 40'000`.
 

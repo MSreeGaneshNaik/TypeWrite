@@ -37,7 +37,7 @@ The machine's behaviour is the product, not a typewriter font on a text box. The
 
 ## Brand Commitments
 
-- Name: **TypeWrite by Jericho**.
+- Name: **TypeWrite**.
 - Mark: the Jericho petal mark (eight quarter-circle leaves), drawn as vector only. The app icon is the mark in ink black on cream old paper, in a rounded square, with a smooth finish.
 - Same rules, look and sounds on web and iPhone.
 
