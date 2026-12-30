@@ -19,7 +19,7 @@ const APP = { three: inline("assets/three-r149.min.js", "text/javascript"), cour
 const parts = ["src/z-engine.js", "src/z-sheet.js", "src/z-paper-glsl.js", "src/z-view-glsl.js", "src/gl.js", "src/app-main.js"];
 function build(assets, out) {
   const css = read("app.css").replace("__F_COURIER__", assets.courier).replace("__F_ELITE__", assets.elite).replace("__F_CUTIVE__", assets.cutive).replace("__F_LEKTON__", assets.lekton);
-  const script = "// TypeWrite by Jericho: a typewriter on the bench. The page and the view are the earlier web machine's; the machine is drawn in anatomy tones.\n"
+  const script = "// TypeWrite: a typewriter on the bench. The page and the view are the earlier web machine's; the machine is drawn in anatomy tones.\n"
     + "const LETTER_HTML = " + JSON.stringify(read("src/letter.html")).replace(/<\//g, "<\\/") + ";\nconst LETTER_SOUNDS = " + read("assets/letter/sounds.json") + ";\n" + "const ASSETS = " + JSON.stringify({ sounds: assets.sounds, dayMp4: assets.dayMp4, dayWebm: assets.dayWebm, nightMp4: assets.nightMp4, nightWebm: assets.nightWebm }) + ";\nlet grainTile = null;\n" + parts.map(read).join("\n");
   const html = read("template.html").replace("__THREE__", assets.three).replace("__CSS__", () => css).replace("__SCRIPT__", () => script);
   writeFileSync(here(out), html);

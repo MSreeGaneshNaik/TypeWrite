@@ -45,9 +45,9 @@ function build(node, scope, key) {
 class DCLogic extends React.Component { render() { const vals = this.renderVals(); return React.createElement(React.Fragment, null, ...Array.from(TEMPLATE.childNodes).map((c, i) => build(c, vals, i)).filter(Boolean)); } }
 const TEMPLATE = document.getElementById("tpl").content;
 `;
-const meta = `<title>TypeWrite by Jericho</title>
+const meta = `<title>TypeWrite</title>
 <meta name="description" content="A typewriter in your browser. Every key clacks, the bell rings near the margin, the ink sits in old paper, and a sheet can go out as a sealed letter.">
-<meta name="theme-color" content="#161514"><meta property="og:title" content="TypeWrite by Jericho">
+<meta name="theme-color" content="#161514"><meta property="og:title" content="TypeWrite">
 <meta property="og:description" content="A typewriter in your browser and on your iPhone. Every key clacks."><meta property="og:image" content="Branding/JerichoTile.png">
 <link rel="icon" type="image/png" href="Branding/JerichoTile.png"><link rel="apple-touch-icon" href="Branding/AppIcon-1024.png">`;
 const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">${meta}${headScripts.map((u) => `<script src="${u}"></script>`).join("")}${helmet}</head><body>

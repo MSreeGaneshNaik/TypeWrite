@@ -2,7 +2,7 @@
   <img src="Branding/JerichoTile.png" width="140" height="140" alt="TypeWrite app icon: the Jericho petal mark in ink black on a rounded cream old-paper tile">
 </p>
 
-<h1 align="center">TypeWrite <sub>by Jericho</sub></h1>
+<h1 align="center">TypeWrite</h1>
 
 <p align="center">
   A typewriter in your browser, on your Mac and on your iPhone.<br>
@@ -151,4 +151,4 @@ open TypeWrite.xcodeproj                 # the Mac and iPhone app: pick a device
 
 ## Credits
 
-TypeWrite is made by Jericho, and the petal mark is Jericho's. The idea of a typewriter notes app was inspired by Platen; TypeWrite is an independent, from-scratch implementation with its own code, art and sounds. The sounds are cut from real manual typewriters by `Tools/make_sounds.py`: the keys, space, backspace and jam are Erik Pålsson's recordings of an Underwood 315 and an Olivetti Dora for [Sounds of Changes](http://www.soundsofchanges.eu) (CC BY 4.0); the bell, return and paper feed are CC0 recordings by knufds and others via [js-typewriter](https://github.com/pbinkley/js-typewriter). Full credits are in [`CREDITS-Sounds.txt`](TypeWrite/Resources/Sounds/CREDITS-Sounds.txt). Typefaces: Courier Prime and Cutive Mono and Lekton (SIL Open Font License 1.1), and Special Elite (Apache License 2.0). The meadow: birdsong by Thimras (CC0) and crickets by dklon (CC BY 3.0); the letter's paper tear by OwlishMedia (CC0) and its folds and slides from Kenney (CC0), all via OpenGameArt and Kenney.nl. TypeWrite uses [three.js](https://threejs.org) (MIT).
+The petal mark is Jericho's. The idea of a typewriter notes app was inspired by Platen; TypeWrite is an independent, from-scratch implementation with its own code, art and sounds. The sounds are cut from real manual typewriters by `Tools/make_sounds.py`: the keys, space, backspace and jam are Erik Pålsson's recordings of an Underwood 315 and an Olivetti Dora for [Sounds of Changes](http://www.soundsofchanges.eu) (CC BY 4.0); the bell, return and paper feed are CC0 recordings by knufds and others via [js-typewriter](https://github.com/pbinkley/js-typewriter). Full credits are in [`CREDITS-Sounds.txt`](TypeWrite/Resources/Sounds/CREDITS-Sounds.txt). Typefaces: Courier Prime and Cutive Mono and Lekton (SIL Open Font License 1.1), and Special Elite (Apache License 2.0). The meadow: birdsong by Thimras (CC0) and crickets by dklon (CC BY 3.0); the letter's paper tear by OwlishMedia (CC0) and its folds and slides from Kenney (CC0), all via OpenGameArt and Kenney.nl. TypeWrite uses [three.js](https://threejs.org) (MIT).
